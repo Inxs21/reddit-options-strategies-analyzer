@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python -c \"import praw, anthropic, rich, pandas; print\\('All imports OK'\\)\")",
+      "Bash(python -c ' *)",
+      "WebFetch(domain:developers.reddit.com)",
+      "Bash(python -c \"import google.generativeai as genai; print\\('Gemini OK'\\)\")",
+      "Bash(python -c \"import ast; [ast.parse\\(open\\(f\\).read\\(\\)\\) or print\\(f'OK {f}'\\) for f in ['config.py','strategy_analyzer.py','main.py']]\")",
+      "Bash(python -c \"from groq import Groq; print\\('groq import OK'\\)\")",
+      "Bash(python main.py scan --subreddits options,thetagang --sort hot)",
+      "Bash(python main.py scan --sort hot)",
+      "Bash(npm list *)",
+      "Bash(npm install *)",
+      "Bash(node generate_doc.js)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
